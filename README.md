@@ -6,13 +6,13 @@ NFT receipt on BNB Chain for every paid invoice.
 
 Three systems that never meet in one product: **Gemini** (chat parsing),
 **PayPal** (Web2 money), **BNB Chain** (Web3 proof). A freelancer types
-"Tagih Budi Rp500.000 untuk desain logo" and gets a sent invoice; when Budi
+"Tagih Budi Rp500.000 untuk desain logo" ("Bill Budi Rp500,000 for a logo design") and gets a sent invoice; when Budi
 pays, a receipt NFT proves it happened — verifiable on-chain, forever.
 
 ## How it works
 
 ```
-chat ("Tagih Budi…") → Gemini parses → PayPal invoice sent
+chat ("Tagih Budi…" — "Bill Budi Rp500,000 for a logo design") → Gemini parses → PayPal invoice sent
      → client pays → receipt record (PENDING) → operator confirms mint
      → PayPhantomReceipt NFT on BNB Chain (BscScan-verifiable)
 ```
